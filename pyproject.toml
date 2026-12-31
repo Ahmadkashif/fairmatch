@@ -1,0 +1,21 @@
+[project]
+name = "fairmatch"
+version = "0.1.0"
+description = "Shows how one-sided matches get as a game widens its search for opponents"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+fairmatch = "fairmatch.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fairmatch"]

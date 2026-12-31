@@ -1,0 +1,19 @@
+moved by up to 600 s, gap 50, growing 0: {'width': 50, 'matches': 104730, 'left': 0.152, 'wait': 88.672, 'one_sided': 0.0, 'favourite': 0.525}
+moved by up to 600 s, gap 100, growing 0: {'width': 100, 'matches': 114510, 'left': 0.072, 'wait': 58.344, 'one_sided': 0.0, 'favourite': 0.548}
+moved by up to 600 s, gap 150, growing 0: {'width': 150, 'matches': 118144, 'left': 0.043, 'wait': 44.195, 'one_sided': 0.0, 'favourite': 0.572}
+moved by up to 600 s, gap 200, growing 0: {'width': 200, 'matches': 120073, 'left': 0.027, 'wait': 35.469, 'one_sided': 0.0, 'favourite': 0.595}
+moved by up to 600 s, gap 300, growing 0: {'width': 300, 'matches': 121919, 'left': 0.012, 'wait': 25.554, 'one_sided': 0.122, 'favourite': 0.635}
+moved by up to 600 s, gap 400, growing 0: {'width': 400, 'matches': 122724, 'left': 0.006, 'wait': 20.157, 'one_sided': 0.255, 'favourite': 0.665}
+moved by up to 600 s, gap inf, growing 0: {'width': inf, 'matches': 123271, 'left': 0.001, 'wait': 14.537, 'one_sided': 0.372, 'favourite': 0.702}
+moved by up to 600 s, gap 50, growing 1: {'width': 50, 'matches': 118131, 'left': 0.043, 'wait': 59.325, 'one_sided': 0.002, 'favourite': 0.553}
+moved by up to 600 s, gap 50, growing 3: {'width': 50, 'matches': 121566, 'left': 0.015, 'wait': 43.115, 'one_sided': 0.046, 'favourite': 0.586}
+moved by up to 1800 s, gap 50, growing 0: {'width': 50, 'matches': 103509, 'left': 0.161, 'wait': 91.757, 'one_sided': 0.0, 'favourite': 0.525}
+moved by up to 1800 s, gap 100, growing 0: {'width': 100, 'matches': 114015, 'left': 0.076, 'wait': 60.176, 'one_sided': 0.0, 'favourite': 0.549}
+moved by up to 1800 s, gap 150, growing 0: {'width': 150, 'matches': 117884, 'left': 0.045, 'wait': 45.236, 'one_sided': 0.0, 'favourite': 0.573}
+moved by up to 1800 s, gap 200, growing 0: {'width': 200, 'matches': 119946, 'left': 0.028, 'wait': 36.294, 'one_sided': 0.0, 'favourite': 0.596}
+moved by up to 1800 s, gap 300, growing 0: {'width': 300, 'matches': 121907, 'left': 0.012, 'wait': 26.137, 'one_sided': 0.124, 'favourite': 0.636}
+moved by up to 1800 s, gap 400, growing 0: {'width': 400, 'matches': 122734, 'left': 0.006, 'wait': 20.662, 'one_sided': 0.257, 'favourite': 0.667}
+moved by up to 1800 s, gap inf, growing 0: {'width': inf, 'matches': 123300, 'left': 0.001, 'wait': 14.646, 'one_sided': 0.376, 'favourite': 0.704}
+moved by up to 1800 s, gap 50, growing 1: {'width': 50, 'matches': 117916, 'left': 0.045, 'wait': 60.854, 'one_sided': 0.003, 'favourite': 0.555}
+moved by up to 1800 s, gap 50, growing 3: {'width': 50, 'matches': 121466, 'left': 0.016, 'wait': 44.252, 'one_sided': 0.049, 'favourite': 0.589}
+real one-sided share 0.206 of 123435
