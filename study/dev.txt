@@ -1,0 +1,21 @@
+121114
+curve Curve(slope=0.004507077372660626, side=0.09117102582918557) elo-scale 0.7829595329830064
+{'from': 0, 'to': 50, 'matches': 6613, 'real': 0.5242, 'fitted': 0.5278, 'elo': 0.535}
+{'from': 50, 'to': 100, 'matches': 5912, 'real': 0.5907, 'fitted': 0.583, 'elo': 0.6046}
+{'from': 100, 'to': 150, 'matches': 4717, 'real': 0.642, 'fitted': 0.6354, 'elo': 0.6704}
+{'from': 150, 'to': 200, 'matches': 3541, 'real': 0.7005, 'fitted': 0.6861, 'elo': 0.73}
+{'from': 200, 'to': 300, 'matches': 4368, 'real': 0.7537, 'fitted': 0.7497, 'elo': 0.8012}
+{'from': 300, 'to': 400, 'matches': 2086, 'real': 0.8166, 'fitted': 0.8257, 'elo': 0.8778}
+{'from': 400, 'to': 600, 'matches': 1384, 'real': 0.8945, 'fitted': 0.8929, 'elo': 0.9365}
+{'from': 600, 'to': inf, 'matches': 260, 'real': 0.9635, 'fitted': 0.9573, 'elo': 0.981}
+{'log_loss': {'fairmatch': 0.61322, 'table': 0.614, 'elo': 0.61728, 'coin': 0.69315}, 'average_miss': {'fairmatch': 0.0066, 'table': 0.0079, 'elo': 0.0273}, 'gap_for_75': [244, 191]}
+200 loss 0.61513 beats elo 10 of 10
+500 loss 0.61411 beats elo 9 of 10
+1000 loss 0.61365 beats elo 10 of 10
+2000 loss 0.6138 beats elo 10 of 10
+5000 loss 0.61343 beats elo 10 of 10
+20000 loss 0.61328 beats elo 10 of 10
+Counter({'blitz': 46249, 'classical': 41703, 'bullet': 32982, 'correspondence': 180})
+blitz Curve(slope=0.004547733223456868, side=0.11252404413890194) 241.57360044814192
+bullet Curve(slope=0.004805114503928401, side=0.08338707651183966) 228.63394571970014
+classical Curve(slope=0.004274814890901707, side=0.06539297202255946) 256.9964587253448
